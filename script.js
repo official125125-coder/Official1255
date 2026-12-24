@@ -3,7 +3,7 @@
 ========================= */
 
 const whatsappLink =
-    "https://wa.link/2j7twc";
+    "https://wa.link/w41hrb";
 
 const telegramSupportLink =
     "https://t.me/Qkw_996";
